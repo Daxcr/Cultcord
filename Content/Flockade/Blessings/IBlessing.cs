@@ -1,4 +1,4 @@
-namespace CotLMinigames.Flockade.Blessings;
+namespace Cultcord.Flockade.Blessings;
 
 public interface IBlessing
 {

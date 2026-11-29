@@ -3,7 +3,7 @@ using Discord.Interactions;
 using Discord.Rest;
 using Discord.WebSocket;
 
-namespace CotLMinigames;
+namespace Cultcord;
 
 public class UserContext
 {

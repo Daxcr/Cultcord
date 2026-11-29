@@ -1,20 +1,20 @@
 using System.Text.Json;
-using CotLMinigames.DB.UserInventory;
-using CotLMinigames.Flockade;
-using CotLMinigames.Knucklebones;
+using Cultcord.DB.UserInventory;
+using Cultcord.Flockade;
+using Cultcord.Knucklebones;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.ChangeTracking;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using static CotLMinigames.Knucklebones.KBGameMetadata;
+using static Cultcord.Knucklebones.KBGameMetadata;
 
-namespace CotLMinigames.DB;
+namespace Cultcord.DB;
 
 public class DatabaseContext : DbContext
 {
     public DbSet<ServerSettings> Servers { get; set; }
     public DbSet<UserData> Users { get; set; }
 
-    protected override void OnConfiguring(DbContextOptionsBuilder options) => options.UseSqlite("Data Source=knucklebones.db");
+    protected override void OnConfiguring(DbContextOptionsBuilder options) => options.UseSqlite("Data Source=cultcord.db");
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

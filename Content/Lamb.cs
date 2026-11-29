@@ -1,3 +1,5 @@
+namespace Cultcord;
+
 public class Lamb
 {
     public string? Hint { get; set; }

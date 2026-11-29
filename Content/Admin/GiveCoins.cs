@@ -1,7 +1,7 @@
 using Discord.WebSocket;
-using CotLMinigames.DB;
+using Cultcord.DB;
 
-namespace CotLMinigames.Admin;
+namespace Cultcord.Admin;
 
 public partial class AdminCommands
 {

@@ -1,4 +1,4 @@
-namespace CotLMinigames;
+namespace Cultcord;
 
 public enum DiceVariant { Normal, New, Delete }
 

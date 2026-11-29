@@ -1,10 +1,10 @@
 using System.Text.Json.Serialization;
-using CotLMinigames.Flockade;
-using CotLMinigames.Knucklebones;
+using Cultcord.Flockade;
+using Cultcord.Knucklebones;
 using Discord;
 using Discord.WebSocket;
 
-namespace CotLMinigames;
+namespace Cultcord;
 
 [JsonPolymorphic]
 [JsonDerivedType(typeof(KBGameMetadata), "kb")]

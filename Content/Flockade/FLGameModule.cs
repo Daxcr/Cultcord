@@ -1,9 +1,9 @@
-using CotLMinigames.DB;
+using Cultcord.DB;
 using Discord;
 using Discord.Interactions;
 using Discord.WebSocket;
 
-namespace CotLMinigames.Flockade;
+namespace Cultcord.Flockade;
 
 [IntegrationType(ApplicationIntegrationType.GuildInstall, ApplicationIntegrationType.UserInstall)]
 [CommandContextType(InteractionContextType.Guild, InteractionContextType.BotDm, InteractionContextType.PrivateChannel)]
@@ -184,62 +184,9 @@ public class FLGameModule : InteractionModuleBase<SocketInteractionContext>
             ping = servermeta.PingOpponents ? $"<@{user?.Id}>" : string.Empty;
         }
 
-
-        await Context.FollowupAsync(ping, embed: embed, components: components);
-        _ = WaitForChallengeExpiry(Context, meta, Context.User.Id, user?.Id, expiry, bet);
+        // MessageBuilder thingy here
 
         initiator.Inventory.Wool -= bet;
-        await db.SaveChangesAsync();
-    }
-
-    public async static Task WaitForChallengeExpiry(UserContext Context, FLGameMetadata meta, ulong initiatorID, ulong? opponentID, TimestampTag expiry, int bet)
-    {
-        await Task.Delay(GameMetadata.ChallengeExpiry * 1000);
-
-        using DatabaseContext db = Database.Create();
-        UserData? initiator = await Database.GetUser(initiatorID, db);
-
-        if (meta != null && !meta.GameStarted && !meta.GameDeclined)
-        {
-            initiator.Inventory.Wool += bet;
-
-            MessageComponent disabledComponents;
-            Embed embed;
-
-            if (opponentID != null)
-            {
-                embed = new EmbedBuilder()
-                    .WithTitle("Match request (Expired)")
-                    .WithDescription($"<@{opponentID}> has been challenged to a game of Flockade by <@{initiatorID}>.\nThis request expired {expiry}. \n\nBet: {BotClient.Emojis.Wool} {meta.Bet}")
-                    .WithColor(Color.DarkerGrey)
-                    .Build();
-
-                disabledComponents = new ComponentBuilder()
-                    .WithButton("Accept", $"accept/disabled", ButtonStyle.Secondary, disabled: true)
-                    .WithButton("Decline", $"decline/disabled", ButtonStyle.Secondary, disabled: true)
-                    .Build();
-            } else
-            {
-                embed = new EmbedBuilder()
-                    .WithTitle("Match request (Expired)")
-                    .WithDescription($"<@{initiatorID}> would like to be challenged to a game of Flockade.\nThis request expired {expiry}. \n\nBet: {BotClient.Emojis.Wool} {meta.Bet}")
-                    .WithColor(Color.DarkerGrey)
-                    .Build();
-
-                disabledComponents = new ComponentBuilder()
-                    .WithButton("Accept", $"accept/disabled", ButtonStyle.Secondary, disabled: true)
-                    .Build();
-            }
-
-            await Context.ModifyOriginalResponseAsync(message =>
-            {
-                message.Embed = embed;
-                message.Components = disabledComponents;
-            });
-
-            BotClient.Games.Remove(meta);
-        }
-
         await db.SaveChangesAsync();
     }
 }
