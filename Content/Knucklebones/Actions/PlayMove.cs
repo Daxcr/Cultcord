@@ -119,7 +119,7 @@ public static partial class Actions
     }
 
 
-    private static byte AIAggro(KBGameMetadata meta)
+    internal static byte AIAggro(KBGameMetadata meta)
     {
         byte dice = meta.CurrentDice;
         KBGameMetadata.Table botTable = meta.OpponentTable;

@@ -3,6 +3,7 @@ using Discord.Interactions;
 using Discord.WebSocket;
 using CotLMinigames.Admin;
 using System.Text.Json;
+using CotLMinigames.Web;
 
 namespace CotLMinigames;
 
@@ -160,12 +161,12 @@ Time (UTC): {DateTime.UtcNow}
 
     public async Task Start(string token)
     {
-        // Server server = new()
-        // {
-        //     Port = 12008,
-        //     Host = "127.0.0.1",
-        //     MaxRequestSize = 10 * 1024 * 1024,
-        // };
+        Server server = new()
+        {
+            Port = 12008,
+            Host = "127.0.0.1",
+            MaxRequestSize = 10 * 1024 * 1024,
+        };
 
         await interactions.AddModuleAsync<Knucklebones.KBGameModule>(null);
         await interactions.AddModuleAsync<Flockade.FLGameModule>(null);
@@ -174,7 +175,7 @@ Time (UTC): {DateTime.UtcNow}
         await Client.LoginAsync(TokenType.Bot, token);
         await Client.StartAsync();
 
-        // server.AcceptingConnections = true;
+        server.AcceptingConnections = true;
 
         await Task.Delay(-1);
     }
