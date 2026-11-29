@@ -1,10 +1,10 @@
 using Discord;
 using Discord.Interactions;
 using Discord.WebSocket;
-using CotLMinigames.Admin;
+using Cultcord.Admin;
 using System.Text.Json;
 
-namespace CotLMinigames;
+namespace Cultcord;
 
 public class BotClient
 {

@@ -1,4 +1,4 @@
-namespace CotLMinigames;
+namespace Cultcord;
 
 public enum DiceVariant { Normal, New, Delete }
 
@@ -74,7 +74,7 @@ public class Emojis
     public string Dice6TripleDelete { get; set; } = "<:dice6_triple_delete:1549203643943751801>";
 
     public string[][][]? DiceLookup;
-    
+
     public void MapEmojis()
     {
         DiceLookup =

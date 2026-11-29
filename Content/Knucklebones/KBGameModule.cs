@@ -2,9 +2,9 @@ using Discord;
 using Discord.Interactions;
 using Discord.Rest;
 using Discord.WebSocket;
-using CotLMinigames.DB;
+using Cultcord.DB;
 
-namespace CotLMinigames.Knucklebones;
+namespace Cultcord.Knucklebones;
 
 [IntegrationType(ApplicationIntegrationType.GuildInstall, ApplicationIntegrationType.UserInstall)]
 [CommandContextType(InteractionContextType.Guild, InteractionContextType.BotDm, InteractionContextType.PrivateChannel)]

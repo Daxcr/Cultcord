@@ -1,7 +1,7 @@
-using CotLMinigames.Flockade.Blessings;
+using Cultcord.Flockade.Blessings;
 using Discord;
 
-namespace CotLMinigames.Flockade;
+namespace Cultcord.Flockade;
 
 public class FLGameMetadata : GameMetadata
 {

@@ -1,4 +1,4 @@
-namespace CotLMinigames.Knucklebones;
+namespace Cultcord.Knucklebones;
 
 public static partial class Actions
 {

@@ -1,9 +1,9 @@
-using CotLMinigames.DB;
+using Cultcord.DB;
 using Discord;
 using Discord.Rest;
 using Discord.WebSocket;
 
-namespace CotLMinigames.Knucklebones;
+namespace Cultcord.Knucklebones;
 
 public static partial class Actions
 {

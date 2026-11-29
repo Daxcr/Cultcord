@@ -1,6 +1,6 @@
-using CotLMinigames.DB.UserInventory;
+using Cultcord.DB.UserInventory;
 
-namespace CotLMinigames.DB;
+namespace Cultcord.DB;
 
 public class UserData
 {
@@ -37,7 +37,7 @@ public class UserData
         SmallBet = 3000, // < 50 coins
         LargeBet = 3001, // 50 - 200 coins
         MassiveBet = 3002, // > 200 coins
-        
+
         WipedTheFloor = 9000, // Scored 5x more than your opponent
         UnluckyGambler = 9001 // Start a massive bet and fumble
     }
