@@ -1,4 +1,4 @@
-namespace CotLMinigames.DB.UserInventory;
+namespace Cultcord.DB.UserInventory;
 
 public class GenericItem
 {

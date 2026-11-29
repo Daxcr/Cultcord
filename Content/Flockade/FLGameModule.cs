@@ -1,7 +1,7 @@
 using Discord;
 using Discord.Interactions;
 
-namespace CotLMinigames.Flockade;
+namespace Cultcord.Flockade;
 
 [IntegrationType(ApplicationIntegrationType.GuildInstall, ApplicationIntegrationType.UserInstall)]
 [CommandContextType(InteractionContextType.Guild, InteractionContextType.BotDm, InteractionContextType.PrivateChannel)]

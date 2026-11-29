@@ -1,6 +1,6 @@
 using Discord;
 
-namespace CotLMinigames.Knucklebones;
+namespace Cultcord.Knucklebones;
 
 public class KBGameMetadata : GameMetadata
 {

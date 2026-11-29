@@ -1,7 +1,7 @@
-using CotLMinigames.Knucklebones;
+using Cultcord.Knucklebones;
 using Discord;
 
-namespace CotLMinigames;
+namespace Cultcord;
 
 public static class MessageBuilder
 {

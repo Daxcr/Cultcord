@@ -1,4 +1,4 @@
-namespace CotLMinigames.DB;
+namespace Cultcord.DB;
 
 public class ServerSettings
 {

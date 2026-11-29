@@ -5,7 +5,9 @@ Migrations/
 knucklebones.db
 knucklebones.db-shm
 knucklebones.db-wal
+cultcord.db
+cultcord.db-shm
+cultcord.db-wal
 admin.txt
 emojis.json
 lamb.json
-Rose/

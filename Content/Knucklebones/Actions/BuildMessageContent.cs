@@ -1,9 +1,9 @@
 // god help me
 
-using CotLMinigames.DB;
+using Cultcord.DB;
 using Discord;
 
-namespace CotLMinigames.Knucklebones;
+namespace Cultcord.Knucklebones;
 
 public static partial class Actions
 {

@@ -1,7 +1,7 @@
 using Microsoft.ML.OnnxRuntime;
 using Microsoft.ML.OnnxRuntime.Tensors;
 
-namespace CotLMinigames.Knucklebones;
+namespace Cultcord.Knucklebones;
 
 public static class KBPolicy
 {
