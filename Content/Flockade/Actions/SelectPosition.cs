@@ -1,6 +1,6 @@
 using Discord.WebSocket;
 
-namespace CotLMinigames.Flockade;
+namespace Cultcord.Flockade;
 
 public static partial class Actions
 {

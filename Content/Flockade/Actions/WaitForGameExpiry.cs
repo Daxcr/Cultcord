@@ -1,4 +1,4 @@
-namespace CotLMinigames.Flockade;
+namespace Cultcord.Flockade;
 
 public static partial class Actions
 {
