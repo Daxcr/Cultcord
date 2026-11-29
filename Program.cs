@@ -1,4 +1,4 @@
-﻿using CotLMinigames;
+using Cultcord;
 
 var bot = new BotClient();
 await bot.Start(File.ReadAllText("token.txt"));
